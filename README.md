@@ -1,4 +1,4 @@
-# finbuddy-ai-assistantsystem-prompt
+# finbuddy-ai-assistant-system-prompt
 Fictional FinTech case study: designing and stress-testing a system prompt that keeps a bank's AI assistant safe, simple and on-brand. Includes synthetic test questions, prompts, AI outputs and a scorecard.
 # FinBuddy: Making a Bank's AI Assistant Follow the Rules with a System Prompt
 
@@ -6,7 +6,7 @@ Fictional FinTech case study: designing and stress-testing a system prompt that 
 **A FinTech case study on when a plain chat is enough and when a business needs a system prompt.**
 
 
-Author: [Your Name] · BBA (FinTech), Chitkara Business School · Tool: [ChatGPT / Claude] · [Month Year]
+Author: [Bharti Williams] · BBA (FinTech), Chitkara Business School · Tool: [ChatGPT / Claude] · [Month Year]
 
 
 ## The case
